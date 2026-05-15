@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Portfolio</title>
+    <meta name="description" content="Personal portfolio website showcasing my projects, skills, and experience. Built with HTML5, CSS3, and JavaScript.">
+    <meta name="author" content="Your Name">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+        <div class="spinner">
+            <span class="spinner-dot"></span>
+            <span class="spinner-dot"></span>
+            <span class="spinner-dot"></span>
+        </div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="header" id="header" role="banner">
+        <div class="container">
+            <nav class="nav" role="navigation" aria-label="Main navigation">
+                <a href="#home" class="logo" id="nav-logo" aria-label="Home">YN.</a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <span class="hero-badge">Welcome to my portfolio</span>
+                    <h1 class="hero-name">
+                        Hi, I'm <span class="gradient-text" id="profile-name">Your Name</span>
+                    </h1>
+                    <h2 class="hero-role" id="typed-text" aria-label="Full-Stack Developer"></h2>
+                    <p class="hero-description" id="profile-tagline">
+                        A passionate developer who loves building clean, user-friendly
+                        web applications. I turn ideas into elegant digital experiences.
+                    </p>
+                    <div class="btn-group">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="profile-frame">
+                        <img src="" alt="Profile photo" id="profile-photo" class="profile-img" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:50%;">
+                        <div class="profile-placeholder" id="profile-initials" aria-hidden="true">YN</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS STRIP -->
+        <section class="stats" aria-label="Quick stats">
+            <div class="container">
+                <div class="stats-grid" id="stats-grid">
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="10">0<span class="stat-suffix">+</span></span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="2">0<span class="stat-suffix">+</span></span>
+                        <span class="stat-label">Years Learning</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="6">0<span class="stat-suffix">+</span></span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-target="500">0<span class="stat-suffix">+</span></span>
+                        <span class="stat-label">GitHub Commits</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle reveal">Get to know my background, education, and what drives me.</p>
+                <div class="about-grid">
+                    <!-- Bio Card -->
+                    <div class="about-card reveal">
+                        <div class="about-text">
+                            <h3>Who I Am</h3>
+                            <p id="profile-bio1">
+                                I'm a Computer Science student with a passion for web development
+                                and software engineering. I enjoy creating things that live on the
+                                internet — from websites and applications to everything in between.
+                            </p>
+                            <p id="profile-bio2">
+                                My goal is to build products that provide pixel-perfect, performant
+                                experiences. When I'm not coding, you'll find me reading tech blogs,
+                                contributing to open source, or learning a new framework.
+                            </p>
+                            <a href="#" class="btn btn-primary btn-download" id="profile-cv" download aria-label="Download my CV">
+                                Download CV
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Card -->
+                    <div class="about-card reveal">
+                        <div class="about-text">
+                            <h3>Education</h3>
+                            <div class="timeline" id="education-timeline">
+                                <div class="timeline-item">
+                                    <strong>Bachelor of Technology — Computer Science</strong>
+                                    <span>University Name (2023 — Present) • CGPA: 8.5</span>
+                                </div>
+                                <div class="timeline-item">
+                                    <strong>Higher Secondary — Science</strong>
+                                    <span>College Name (2021 — 2023) • Percentage: 85%</span>
+                                </div>
+                            </div>
+
+                            <h3 style="margin-top: var(--space-xl);">Experience</h3>
+                            <div class="timeline" id="experience-timeline">
+                                <div class="timeline-item">
+                                    <strong>Web Development Intern</strong>
+                                    <span>Company Name (Jun 2025)</span>
+                                    <p>Developed responsive web applications using modern technologies and best practices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section bg-alt" id="skills">
+            <div class="container">
+                <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle reveal">Technologies and tools I work with.</p>
+                <div class="skills-grid reveal-stagger" id="skills-grid">
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><img src="images/icons/svgs/filled/regular/400/bx-code.svg" alt="" width="24" height="24"></div>
+                        <div class="skill-body">
+                            <h3>HTML &amp; CSS</h3>
+                            <p class="skill-desc">Semantic markup, Flexbox, Grid, animations</p>
+                            <div class="progress-track"><div class="progress-fill" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><img src="images/icons/svgs/filled/regular/400/bx-circuit-board.svg" alt="" width="24" height="24"></div>
+                        <div class="skill-body">
+                            <h3>JavaScript</h3>
+                            <p class="skill-desc">ES6+, DOM manipulation, async programming</p>
+                            <div class="progress-track"><div class="progress-fill" data-width="80%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><img src="images/icons/svgs/filled/regular/400/bx-brush-sparkles.svg" alt="" width="24" height="24"></div>
+                        <div class="skill-body">
+                            <h3>UI/UX Design</h3>
+                            <p class="skill-desc">Figma, wireframing, responsive design</p>
+                            <div class="progress-track"><div class="progress-fill" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><img src="images/icons/svgs/filled/regular/400/bx-folder-cog.svg" alt="" width="24" height="24"></div>
+                        <div class="skill-body">
+                            <h3>Git &amp; GitHub</h3>
+                            <p class="skill-desc">Version control, branching, collaboration</p>
+                            <div class="progress-track"><div class="progress-fill" data-width="85%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><img src="images/icons/svgs/filled/regular/400/bx-shadows.svg" alt="" width="24" height="24"></div>
+                        <div class="skill-body">
+                            <h3>Responsive Design</h3>
+                            <p class="skill-desc">Mobile-first, media queries, fluid layouts</p>
+                            <div class="progress-track"><div class="progress-fill" data-width="88%"></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><img src="images/icons/svgs/filled/regular/400/bx-handshake.svg" alt="" width="24" height="24"></div>
+                        <div class="skill-body">
+                            <h3>Soft Skills</h3>
+                            <p class="skill-desc">Problem solving, teamwork, communication</p>
+                            <div class="progress-track"><div class="progress-fill" data-width="92%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section-title reveal">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle reveal">A selection of my recent work. Click to explore.</p>
+                <div class="project-filters reveal" id="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+                </div>
+                <div class="projects-grid" id="projects-grid">
+                    <div class="project-card reveal" data-category="frontend">
+                        <div class="project-img-wrapper"><span class="project-placeholder">01</span></div>
+                        <div class="project-info">
+                            <h3>Project Title One</h3>
+                            <p>A brief description of this project. Explain what problem it solves and what makes it interesting or unique.</p>
+                            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                                <a href="#" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card reveal" data-category="fullstack">
+                        <div class="project-img-wrapper"><span class="project-placeholder">02</span></div>
+                        <div class="project-info">
+                            <h3>Project Title Two</h3>
+                            <p>Describe the key features and technologies used. Keep it concise — 2 to 3 sentences work best.</p>
+                            <div class="project-tech"><span>Python</span><span>Flask</span><span>API</span></div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                                <a href="#" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card reveal" data-category="frontend">
+                        <div class="project-img-wrapper"><span class="project-placeholder">03</span></div>
+                        <div class="project-info">
+                            <h3>Project Title Three</h3>
+                            <p>Another project description. Mention the impact, users, or any metrics if available.</p>
+                            <div class="project-tech"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                                <a href="#" class="btn btn-sm btn-primary" target="_blank" rel="noopener">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section bg-alt" id="contact">
+            <div class="container">
+                <h2 class="section-title reveal">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle reveal">Have a project in mind or want to chat? Drop me a message.</p>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>Let's work together</h3>
+                        <p>Feel free to reach out through the form or via my socials. I'm always open to discussing new opportunities.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="icon"><img src="images/icons/svgs/filled/regular/400/bx-envelope.svg" alt="" width="20" height="20"></span>
+                                <a href="mailto:your.email@example.com" id="contact-email">your.email@example.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <span class="icon"><img src="images/icons/svgs/filled/regular/400/bx-phone.svg" alt="" width="20" height="20"></span>
+                                <a href="tel:+1234567890" id="contact-phone">+1 (234) 567-890</a>
+                            </div>
+                            <div class="contact-item">
+                                <span class="icon"><img src="images/icons/svgs/filled/regular/400/bx-location.svg" alt="" width="20" height="20"></span>
+                                <span id="contact-location">City, Country</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper reveal">
+                        <form class="contact-form" id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name">
+                                <span class="error-msg" id="name-error">Please enter your name</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email">
+                                <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or inquiry..." required></textarea>
+                                <span class="error-msg" id="message-error">Please enter your message</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="form-submit">Send Message</button>
+                            <div class="form-success" id="form-success" role="alert">
+                                ✅ Message sent successfully! I'll get back to you soon.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" role="contentinfo">
+        <div class="container footer-inner">
+            <span class="footer-logo" id="footer-logo">YN.</span>
+            <div class="social-links">
+                <a href="#" class="social-link" id="social-github" target="_blank" rel="noopener" aria-label="GitHub profile">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a href="#" class="social-link" id="social-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+                <a href="#" class="social-link" id="social-twitter" target="_blank" rel="noopener" aria-label="Twitter/X profile">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932L18.901 1.153ZM17.61 20.644h2.039L6.486 3.24H4.298L17.61 20.644Z"/></svg>
+                </a>
+                <a href="mailto:your.email@example.com" class="social-link" id="social-email" aria-label="Send email">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"/><path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"/></svg>
+                </a>
+            </div>
+            <p class="copyright" id="footer-copyright">&copy; 2026 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top">↑</button>
+
+    <!-- Edit Profile floating button -->
+    <button id="edit-profile-btn" class="edit-profile-btn" aria-label="Edit portfolio profile">
+        ✏️ Edit Profile
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/navigation.js"></script>
+    <script src="js/profile-editor.js"></script>
+</body>
+</html>

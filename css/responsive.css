@@ -1,0 +1,137 @@
+/* ============================================================
+   css/responsive.css — Media Queries (Mobile-First)
+   
+   Base styles (mobile) live in style.css.
+   Each breakpoint progressively enhances the layout.
+   ============================================================ */
+
+/* ==========================================
+   SMALL DEVICES  ≥ 480px  (Large Phones)
+   ========================================== */
+@media screen and (min-width: 480px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ==========================================
+   MEDIUM DEVICES  ≥ 768px  (Tablets)
+   ========================================== */
+@media screen and (min-width: 768px) {
+
+  /* Scale up typography */
+  :root {
+    --fs-display: 3rem;
+    --fs-h1: 2.5rem;
+    --fs-h2: 1.85rem;
+    --fs-h3: 1.25rem;
+  }
+
+  /* ---- Header / Nav ---- */
+  .hamburger { display: none; }
+
+  .nav-menu {
+    position: static;
+    flex-direction: row;
+    background: transparent;
+    transform: none;
+    gap: var(--space-xl);
+  }
+
+  .nav-link {
+    font-size: var(--fs-small);
+  }
+
+  /* ---- Hero ---- */
+  .hero-container {
+    grid-template-columns: 1.15fr 0.85fr;
+    text-align: left;
+    gap: var(--space-3xl);
+  }
+
+  .hero-content { order: 1; }
+  .hero-visual  { order: 2; }
+
+  .hero-description {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .profile-frame {
+    width: 280px;
+    height: 280px;
+  }
+
+  /* ---- About ---- */
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* ---- Skills ---- */
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---- Projects ---- */
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---- Contact ---- */
+  .contact-grid {
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+  }
+
+  /* ---- Footer ---- */
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+/* ==========================================
+   LARGE DEVICES  ≥ 1024px  (Laptops / Desktops)
+   ========================================== */
+@media screen and (min-width: 1024px) {
+
+  :root {
+    --fs-display: 3.5rem;
+    --fs-h1: 2.75rem;
+    --fs-h2: 2rem;
+    --fs-h3: 1.35rem;
+  }
+
+  .section { padding: var(--space-4xl) 0; }
+
+  .profile-frame {
+    width: 340px;
+    height: 340px;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ==========================================
+   EXTRA LARGE  ≥ 1280px  (Wide Desktops)
+   ========================================== */
+@media screen and (min-width: 1280px) {
+  .container {
+    padding: 0 var(--space-xl);
+  }
+}
